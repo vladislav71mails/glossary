@@ -1,34 +1,92 @@
 {
   "suggestions": {
-    "Диагностика ошибок синхронизации": {
-      "quickAnswer": "Поиск и устранение проблем синхронизации данных между базами 1С.",
+    "Тестовый аккаунт облака для сотрудников": {
+      "priority": 2,
+      "quickAnswer": "Порядок получения и использования тестовых облачных аккаунтов сотрудниками для тестирования и обучения.",
       "links": [
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/konsultaciya-po-funkcionalu-1s/diagnostika-oshibok-sinhronizaczii/",
-          "text": "Диагностика ошибок синхронизации"
+          "url": "https://corp-portal.tula.scloud.ru/docs/informaciya-dlya-sotrudnikov/testovyj-akkaunt-oblaka-dlya-sotrudnikov/",
+          "text": "Тестовый аккаунт облака"
+        }
+      ]
+    },
+    "Регламентные задания": {
+      "quickAnswer": "Инструкция по включению, согласованию и настройке регламентных (фоновых) заданий в клиент-серверных базах 1С.",
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-s-sql/proczedury-vklyucheniya-ili-soglasovaniya-vklyucheniya-reglamentnyh-zadanij-dlya-klient-servernyh-baz-v-servise/",
+          "text": "Процедуры включения регламентных заданий"
         }
       ],
       "priority": 3
     },
-    "Сводная таблица переходных обновлений": {
+    "Выгрузка информационных баз пользователю": {
+      "quickAnswer": "Порядок и правила выгрузки информационных баз по запросу пользователя, в том числе на файлообменник.",
       "priority": 3,
       "links": [
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/konsultaciya-po-obnovleniyu/svodnaya-tablicza-perehodnyh-obnovlenij/",
-          "text": "Сводная таблица переходных обновлений"
+          "text": "Выгрузка информационных баз пользователю",
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-zaprosam-polzovatelej/vygruzka-informaczionnyh-baz-polzovatelyu/"
+        },
+        {
+          "text": "Выгрузка баз на файлообменник",
+          "url": "https://corp-portal.tula.scloud.ru/docs/kopiya-bazy/vygruzka-baz-na-fajloobmennik/"
         }
-      ],
-      "quickAnswer": ""
+      ]
     },
-    "Приоритизация обращений": {
+    "СЛК": {
       "links": [
         {
-          "text": "Приоритизация работ с обращениями",
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-po-zayavkam/prioritizacziya-rabot-s-obrashheniyami/"
+          "url": "https://corp-portal.tula.scloud.ru/docs/otsutstvuet-podklyuchenie-k-baze/slk-i-diagnostika-ego-oshibok/",
+          "text": "Диагностика ошибок СЛК"
+        },
+        {
+          "text": "Перенос базы данных отраслевой конфигурации",
+          "url": "https://corp-portal.tula.scloud.ru/docs/perenos-otraslevoj-konfiguracii/perenos-bazy-dannyh-otraslevoj-konfiguraczii/"
+        },
+        {
+          "text": "Размещение отраслевой конфигурации",
+          "url": "https://corp-portal.tula.scloud.ru/docs/perenos-otraslevoj-konfiguracii/razmeshhenie-otraslevoj-konfiguraczii/"
         }
       ],
       "priority": 4,
-      "quickAnswer": "Система оценки и определения приоритетов при обработке обращений пользователей."
+      "quickAnswer": "Работа с системой лицензирования 1С (СЛК) и устранение распространённых ошибок лицензирования и переносом отраслевых конфигураций."
+    },
+    "Обновление баз": {
+      "priority": 4,
+      "quickAnswer": "ТП обновляет базы по запросу только в период отчётности или по VIP-подписке. В остальных случаях пользователь обновляет самостоятельно через Автоматизатор, конфигуратор или автообновление в ЛК. Есть исключения — см. регламент.",
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-obnovleniyam-baz-i-platformy/reglament-po-obnovleniyu-baz/",
+          "text": "Регламент по обновлению баз"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/avtomaticheskoe-obnovlenie-baz-2/",
+          "text": "Автоматическое обновление баз"
+        },
+        {
+          "text": "Диагностика ошибок баз на автообновлении",
+          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-1s/diagnostika-oshibok-baz-na-avtoobnovlenii/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/konsultaciya-po-obnovleniyu/avtomatizator-obnovlenij/",
+          "text": "Автоматизатор обновлений"
+        },
+        {
+          "text": "Резервные копии Автоматизатора",
+          "url": "https://corp-portal.tula.scloud.ru/docs/kopiya-bazy/rezervnye-kopii-prilozheniya-obnovlenie-1s/"
+        }
+      ]
+    },
+    "Namespace": {
+      "links": [
+        {
+          "text": "АРМ СКОП",
+          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/funkczional-arm-operatora-scop/"
+        }
+      ],
+      "quickAnswer": "Namespace — группа пользователей, объединённая общими ресурсами (права, базы, настройки).",
+      "priority": 2
     },
     "VPN": {
       "links": [
@@ -37,12 +95,312 @@
           "text": "Диагностика проблем с подключением"
         },
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/it999instrukcii-po-katalogu-uslug999medlennaya-rabota/medlennaya-rabota-baz-novaya-versiya-reglamenta/",
-          "text": "Медленная работа баз (сетевая диагностика)"
+          "text": "Медленная работа баз (сетевая диагностика)",
+          "url": "https://corp-portal.tula.scloud.ru/docs/it999instrukcii-po-katalogu-uslug999medlennaya-rabota/medlennaya-rabota-baz-novaya-versiya-reglamenta/"
+        }
+      ],
+      "quickAnswer": "Проблемы доступа через VPN (ключ, подключение, разрывы). Проверьте актуальность VPN-клиента/ключа и выполните сетевую диагностику (пинги terminal.scloud.ru для тонкого клиента/браузера, rds01.scloud.ru для RDP).",
+      "priority": 3
+    },
+    "Печать": {
+      "links": [
+        {
+          "text": "Сложности работы на LinuxRDP",
+          "url": "https://corp-portal.tula.scloud.ru/docs/linux-kontur/slozhnosti-raboty-na-linuxrdp/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/otsutstvuet-podklyuchenie-k-baze/diagnostika-problem-s-podklyucheniem/",
+          "text": "Диагностика проблем с подключением"
         }
       ],
       "priority": 3,
-      "quickAnswer": "Проблемы доступа через VPN (ключ, подключение, разрывы). Проверьте актуальность VPN-клиента/ключа и выполните сетевую диагностику (пинги terminal.scloud.ru для тонкого клиента/браузера, rds01.scloud.ru для RDP)."
+      "quickAnswer": "Проблемы печати из 1С (в т.ч. через RDP/LRDP) чаще связаны с принтером на стороне пользователя, драйверами или ограничениями удалённого рабочего стола. Проверьте: идёт ли печать локально из Блокнота или Word — если нет, клиенту нужно обновить драйверы принтера. Если печать не работает в RDP — аналогично проверьте печать через Блокнот в той же сессии; по результату будет понятно, проблема в принтере или в 1С. В 1С принтер должен быть выбран по умолчанию."
+    },
+    "Отладка": {
+      "priority": 4,
+      "links": [
+        {
+          "text": "Отладка по HTTP",
+          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-sql/otladka-po-http/"
+        },
+        {
+          "text": "Предоставление копии клиент-серверной ИБ (для отладки)",
+          "url": "https://corp-portal.tula.scloud.ru/docs/kopiya-bazy/predostavlenie-kopii-klient-servernoj-ib/"
+        },
+        {
+          "text": "Ошибки профиля безопасности",
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-s-sql/pravila-po-rabotam-s-zayavkami-s-oshibkami-profilya-bezopasnosti/"
+        }
+      ],
+      "quickAnswer": "В сервисе отладка предоставляется по протоколу HTTP. Настраивать отладку необходимо в сеансе пользователя. Для файловых баз HTTP-отладка недоступна — нужен перенос в клиент-сервер на контур с отладкой."
+    },
+    "телефония": {
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/telefoniya-v-1s-obzor-i-zona-otvetstvennosti/",
+          "text": "Обзор (зоны ответственных, требования и т.д.)"
+        },
+        {
+          "text": "В конфигурации «Салон Красоты»",
+          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/nastrojka-telefonii-v-konfiguraczii-salon-krasoty/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/nastrojka-telefonii-ot-dom-ru-na-primere-unf/",
+          "text": "от Дом.РУ на примере УНФ"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/nastrojka-telefonii-ot-megafon-na-primere-unf/",
+          "text": "от Мегафон на примере УНФ"
+        },
+        {
+          "text": "IP-АТС Mango Office с 1С-Рарус",
+          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/nastrojka-ip-atc-mango-office-s-1s-rarus-integracziya-s-oblachnoj-telefoniej-upravlenie-nashej-firmoj/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/prostye-zvonki/",
+          "text": "Базовый механизм \"простые звонки\""
+        }
+      ],
+      "quickAnswer": "Сборка статей по теме телефония",
+      "priority": 3
+    },
+    "Тонкий клиент": {
+      "priority": 4,
+      "quickAnswer": "Тонкий клиент 1С — приложение для запуска баз через web-публикацию. Установка на Windows и Linux, настройка доступа, типичные ошибки (в т.ч. «Не найден Data1.cab» при кириллице в пути — перенести инсталлятор в путь без кириллицы).",
+      "links": [
+        {
+          "text": "Настройка доступа через тонкий клиент",
+          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-podklyucheniya-k-oblaku/nastrojka-dostupa-cherez-tonkij-klient/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-podklyucheniya-k-oblaku/ustanovka-tonkogo-klienta-na-linux/",
+          "text": "Установка тонкого клиента на Linux"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/otsutstvuet-podklyuchenie-k-baze/diagnostika-problem-s-podklyucheniem/",
+          "text": "Диагностика проблем с подключением"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-podklyucheniya-k-oblaku/podklyuchenie-k-oblaku/",
+          "text": "Подключение к облаку"
+        }
+      ]
+    },
+    "VRD и публикация": {
+      "quickAnswer": "Публикация информационных баз и сервисов 1С: WEB, HTTP, OData (бывшие отдельные статьи VRD/ODATA объединены в одну).",
+      "priority": 3,
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/publikaciya-servisov/publikacziya-informaczionnyh-baz-web-i-http-servisov/",
+          "text": "Публикация баз и сервисов 1С: WEB, HTTP, OData"
+        }
+      ]
+    },
+    "techsupport": {
+      "quickAnswer": "techsupport — это пользователь от личного кабинета scloud.ru, все взаимодействия происходят оттуда. Зайти можно через ЛКМ.\nВсе базы создаются на служебном узле sql-pg-ns999.\nУдаление баз производится через личный кабинет.",
+      "priority": 3,
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/rabota-s-sluzhebnymi-bazami-cherez-techsupport/",
+          "text": "Работа с служебными базами через techsupport"
+        }
+      ]
+    },
+    "Торговое оборудование": {
+      "priority": 3,
+      "quickAnswer": "",
+      "links": [
+        {
+          "text": "Обзор",
+          "url": "https://corp-portal.tula.scloud.ru/docs/torgovoe-oborudovanie-new/konsultacziya-i-podklyuchenie-torgovogo-oborudovaniya/"
+        },
+        {
+          "text": "Процесс настройки и драйверы ТО",
+          "url": "https://corp-portal.tula.scloud.ru/docs/torgovoe-oborudovanie-new/proczess-nastrojki-to/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/torgovoe-oborudovanie-new/osnovnye-oshibki-pri-rabote-s-to/",
+          "text": "Основные ошибки при работе с ТО"
+        }
+      ]
+    },
+    "Виртуальный диск W": {
+      "priority": 3,
+      "links": [
+        {
+          "text": "Виртуальный диск W",
+          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-diskom-w/chto-takoe-disk-w/"
+        },
+        {
+          "text": "Статья для клиентов",
+          "url": "https://scloud.ru/techinfo_1c_online/diskovoe-prostranstvo/nastroyka-i-ispolzovanie-virtualnogo-diska-w/"
+        }
+      ],
+      "quickAnswer": "Виртуальный диск W  — это логическое пространство для хранения файлов,  которое имитирует работу обычного диска, но физически располагается на удалённых серверах"
+    },
+    "Приоритизация обращений": {
+      "links": [
+        {
+          "text": "Приоритизация работ с обращениями",
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-po-zayavkam/prioritizacziya-rabot-s-obrashheniyami/"
+        }
+      ],
+      "quickAnswer": "Система оценки и определения приоритетов при обработке обращений пользователей.",
+      "priority": 4
+    },
+    "Информационно-технологическое сопровождение": {
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/servisy-its/informaczionno-tehnologicheskoe-soprovozhdenie/",
+          "text": "1С ИТС"
+        }
+      ],
+      "priority": 3,
+      "quickAnswer": ""
+    },
+    "Ошибка профиля безопасности": {
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-s-sql/pravila-po-rabotam-s-zayavkami-s-oshibkami-profilya-bezopasnosti/",
+          "text": "Ошибки профиля безопасности"
+        }
+      ],
+      "quickAnswer": "Ошибка возникает, когда сервер 1С пытается выполнить действие, запрещённое текущим профилем безопасности. Нужно проверить настройки профиля или эскалировать.",
+      "priority": 2
+    },
+    "График": {
+      "quickAnswer": "Номер дежурного ServiceCom:\n▫️Постоянный номер: 8-950-908-29-07",
+      "links": [
+        {
+          "text": "График дежурств отделов компании",
+          "url": "https://corp-portal.tula.scloud.ru/docs/dolzhnostnye-obyazannosti/dezhurnyj-speczialist-tp/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/organizacionnaya-informaciya-otdela/grafik-otpuskov-it-tehpodderzhka-2025-g/",
+          "text": "Отпуска тех.поддержки"
+        }
+      ],
+      "priority": 3
+    },
+    "Поиск причин отсутствия обновления базы": {
+      "priority": 3,
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-1s/poisk-prichin-otsutstviya-obnovleniya-bazy-po-podpiske-na-avtoobnovlenie-perejti-k-konczu-metadannyh/",
+          "text": "Диагностика отсутствия обновления"
+        }
+      ],
+      "quickAnswer": "Диагностика и устранение причин, по которым база не обновляется по подписке на автообновление."
+    },
+    "Маркировка и ЕГАИС": {
+      "links": [
+        {
+          "text": "Настройка ЕГАИС в 1С",
+          "url": "https://corp-portal.tula.scloud.ru/docs/konsultaciya-i-podklyuchenie-torgovogo-oborudovaniya/nastrojka-egais-v-1s/"
+        },
+        {
+          "text": "Сопоставление организаций ЕГАИС в УНФ 1.6",
+          "url": "https://corp-portal.tula.scloud.ru/docs/oshibki-torgovogo-oborudovaniya/sopostavlenie-organizaczij-egais-v-unf-1-6/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-zaprosam-polzovatelej/platnye-raboty/",
+          "text": "Платные работы (ЕГАИС, маркировка, СКЗИ)"
+        }
+      ],
+      "quickAnswer": "Настройка и типичные ошибки ЕГАИС и маркировки: УТМ, публикация базы через тонкий клиент, сопоставление организаций, СКЗИ/ЭЦП. Для работы с ЕГАИС база должна быть опубликована и открываться через тонкий клиент.",
+      "priority": 4
+    },
+    "Работа с ЭЦП": {
+      "priority": 4,
+      "quickAnswer": "Регламент действий сотрудников при работе с электронной цифровой подписью (получение, использование, проблемы).",
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-zaprosam-polzovatelej/reglament-dejstvij-sotrudnikov-pri-rabote-s-eczp/",
+          "text": "Регламент действий при работе с ЭЦП"
+        }
+      ]
+    },
+    "Диагностика ошибок синхронизации": {
+      "priority": 3,
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/konsultaciya-po-funkcionalu-1s/diagnostika-oshibok-sinhronizaczii/",
+          "text": "Диагностика ошибок синхронизации"
+        }
+      ],
+      "quickAnswer": "Поиск и устранение проблем синхронизации данных между базами 1С."
+    },
+    "Диагностика обменов запросов 1С": {
+      "priority": 4,
+      "links": [
+        {
+          "text": "Диагностика обменов запросов 1С",
+          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-1s/diagnostika-obmenov-zaprosov-1s/"
+        }
+      ],
+      "quickAnswer": "ТП выполняет только диагностику доступности и фиксацию факта отправки/получения HTTPS-запросов из 1С (обмен с сайтом, ЕГАИС и т.п.). Тело запроса не анализируется — данные передаются программисту клиента. Нужна база на сервере с отладкой, права Администратора и настройка прокси mitmproxy (prod-infra-web-mitmproxy-1.foss.scloud.local:8080). После сбора — обязательно отключить прокси."
+    },
+    "Настройка сканеров": {
+      "priority": 3,
+      "quickAnswer": "",
+      "links": [
+        {
+          "text": "Основная статья (обзор)",
+          "url": "https://corp-portal.tula.scloud.ru/docs/torgovoe-oborudovanie-new/nastrojka-skanerov-dlya-to-v-1s/"
+        },
+        {
+          "text": "1С:Сканер чеков",
+          "url": "https://corp-portal.tula.scloud.ru/docs/servisy-its/1sskaner-chekov/"
+        }
+      ]
+    },
+    "Mag1C": {
+      "priority": 3,
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/servisy-its/mag1c/",
+          "text": "Mag1C (Обзорная статья)"
+        },
+        {
+          "text": "Описание с ИТС",
+          "url": "https://portal.1c.ru/applications/1C-MAG"
+        },
+        {
+          "url": "https://download.mag1c.ru/applications/download",
+          "text": "Скачать расширения"
+        }
+      ],
+      "quickAnswer": "Веб-витрина — это сайт с перечнем товаров и возможностью приема заявок от клиентов. Всё работает, как привычные сайты интернет-магазинов."
+    },
+    "Классификаторы 1С": {
+      "priority": 5,
+      "links": [
+        {
+          "text": "Программное средство «Классификаторы 1С»",
+          "url": "https://corp-portal.tula.scloud.ru/docs/zagruzka-obnovleniya-spravochnikov/programmnoe-sredstvo-klassifikatory-1s/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/zagruzka-obnovleniya-spravochnikov/obnovlenie-kladr-fias/",
+          "text": "Обновление КЛАДР (ФИАС)"
+        },
+        {
+          "text": "Загрузка справочника ОКОФ",
+          "url": "https://corp-portal.tula.scloud.ru/docs/zagruzka-obnovleniya-spravochnikov/zagruzka-spravochnika-okof/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/zagruzka-obnovleniya-spravochnikov/zagruzka-spravochnika-enaof/",
+          "text": "Загрузка справочника ЕНАОФ"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/zagruzka-obnovleniya-spravochnikov/zagruzka-mrot/",
+          "text": "Загрузка МРОТ"
+        },
+        {
+          "text": "Каталоги с загрузкой обновлений и справочников",
+          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/katalogi-s-zagruzkoj-obnovlenij-konfiguraczij-i-spravochnikov/"
+        }
+      ],
+      "quickAnswer": "Классификаторы 1С (КЛАДР/ФИАС, банки, ОКОФ, ЕНАОФ, МРОТ и др.) загружают и обновляют через «Администрирование → Интернет-поддержка и сервисы → Классификаторы и курсы валют» или через приложение «Классификаторы 1С». Для адресного классификатора есть отдельные каталоги на clusterfs."
     },
     "Личный кабинет менеджера": {
       "links": [
@@ -58,184 +416,120 @@
       "quickAnswer": "Кабинет менеджера (ЛКМ) — веб-интерфейс для оперативного обслуживания клиентов. Предоставляет информацию об оплатах, тарифах, базах данных и позволяет совершать действия с аккаунтом пользователя.\n",
       "priority": 3
     },
-    "Маркировка и ЕГАИС": {
-      "quickAnswer": "Настройка и типичные ошибки ЕГАИС и маркировки: УТМ, публикация базы через тонкий клиент, сопоставление организаций, СКЗИ/ЭЦП. Для работы с ЕГАИС база должна быть опубликована и открываться через тонкий клиент.",
+    "Сжатие баз": {
+      "quickAnswer": "Инструкция по сжатию информационных баз 1С для уменьшения размера и оптимизации.",
       "links": [
         {
-          "text": "Настройка ЕГАИС в 1С",
-          "url": "https://corp-portal.tula.scloud.ru/docs/konsultaciya-i-podklyuchenie-torgovogo-oborudovaniya/nastrojka-egais-v-1s/"
-        },
-        {
-          "text": "Сопоставление организаций ЕГАИС в УНФ 1.6",
-          "url": "https://corp-portal.tula.scloud.ru/docs/oshibki-torgovogo-oborudovaniya/sopostavlenie-organizaczij-egais-v-unf-1-6/"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-zaprosam-polzovatelej/platnye-raboty/",
-          "text": "Платные работы (ЕГАИС, маркировка, СКЗИ)"
+          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-sql/szhatie-baz/",
+          "text": "Сжатие баз"
         }
       ],
-      "priority": 4
-    },
-    "Работы 2-й линии": {
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-zaprosam-polzovatelej/platnye-raboty/",
-          "text": "Платные работы"
-        },
-        {
-          "text": "Локальная 1С",
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-zaprosam-polzovatelej/lokalnaya-1s/"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-po-zayavkam/privlechenie-1s-programmistov-dlya-resheniya-zadach-it-ili-1s-konsultantov/",
-          "text": "Привлечение 1С-программистов"
-        },
-        {
-          "text": "Эскалация на 2-ю линию",
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-po-zayavkam/eskalacziya-zayavok-na-vtoruyu-liniyu/"
-        }
-      ],
-      "quickAnswer": "1-я линия описывает эскалацию в чате «Рабочие вопросы». 2-я линия проверяет задачу и либо согласует эскалацию, либо даёт рекомендации (что ещё проверить / как исправить).",
       "priority": 3
     },
-    "Сложности работы на Linux RDP": {
-      "quickAnswer": "Особенности и типичные проблемы при работе через удалённый рабочий стол на Linux.",
+    "Публикация баз и сервисов": {
+      "priority": 3,
+      "quickAnswer": "OData – универсальный протокол для работы с данными (чтение, запись, фильтрация)\nWeb-сервисы (SOAP) – классический формат обмена, использует XML\nHTTP-сервисы – более современный и простой способ, чаще всего работает с JSON\nВ статье: \"Как узнать имя публикации\"; \"Как узнать название (alias) сервиса\"; \"Создание анонимной публикации\"; \"Проверка работоспособности сервиса\"; \"Подключение к сервисам\"",
       "links": [
         {
-          "text": "Linux RDP",
-          "url": "https://corp-portal.tula.scloud.ru/docs/linux-kontur/slozhnosti-raboty-na-linuxrdp/"
+          "text": "Публикация баз и сервисов 1С: WEB, HTTP, OData",
+          "url": "https://corp-portal.tula.scloud.ru/docs/publikaciya-servisov/publikacziya-informaczionnyh-baz-web-i-http-servisov/"
         }
-      ],
-      "priority": 2
+      ]
     },
-    "VRD и публикация": {
+    "Функционал АРМ оператора SCOP": {
       "links": [
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/publikaciya-servisov/publikacziya-informaczionnyh-baz-web-i-http-servisov/",
-          "text": "Публикация баз и сервисов 1С: WEB, HTTP, OData"
+          "text": "Функционал АРМ оператора SCOP",
+          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/funkczional-arm-operatora-scop/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/funkczional-arm-operatora-scop/#bazy_dannyh",
+          "text": "Получить срез таблицы (Контекстное меню)"
         }
       ],
-      "quickAnswer": "Публикация информационных баз и сервисов 1С: WEB, HTTP, OData (бывшие отдельные статьи VRD/ODATA объединены в одну).",
+      "quickAnswer": "SCOP (service cloud operator program) — автоматизированное рабочее место оператора. СКОП предназначен для оперативного решения несложных технических запросов/проблем пользователей клиентской службой без составления заявок.",
+      "priority": 3
+    },
+    "Вопросы, требующие передачи заявки в другой отдел": {
+      "links": [
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-po-zayavkam/voprosy-trebuyushhie-peredachi-zayavki-v-drugoj-otdel/",
+          "text": "Передача заявок между отделами"
+        }
+      ],
+      "quickAnswer": "Список ситуаций и критериев, когда заявку необходимо передать в другой отдел. Содержит процедуру передачи.",
       "priority": 3
     },
     "Поиск баз и ЭЦП удалённого пользователя": {
       "quickAnswer": "Как найти информационные базы и ЭЦП удалённого / внешнего пользователя.",
+      "priority": 3,
       "links": [
         {
           "url": "https://corp-portal.tula.scloud.ru/docs/kopiya-bazy/kak-najti-bazy-i-eczp-udalennogo-polzovatelya/",
           "text": "Поиск ИБ и ЭЦП удалённого пользователя"
         }
-      ],
-      "priority": 3
+      ]
     },
-    "СЛК": {
-      "quickAnswer": "Работа с системой лицензирования 1С (СЛК) и устранение распространённых ошибок лицензирования и переносом отраслевых конфигураций.",
+    "Медленная работа баз": {
+      "quickAnswer": "Диагностика и действия при низкой производительности информационных баз (новая версия регламента).",
       "links": [
         {
-          "text": "Диагностика ошибок СЛК",
-          "url": "https://corp-portal.tula.scloud.ru/docs/otsutstvuet-podklyuchenie-k-baze/slk-i-diagnostika-ego-oshibok/"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/perenos-otraslevoj-konfiguracii/perenos-bazy-dannyh-otraslevoj-konfiguraczii/",
-          "text": "Перенос базы данных отраслевой конфигурации"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/perenos-otraslevoj-konfiguracii/razmeshhenie-otraslevoj-konfiguraczii/",
-          "text": "Размещение отраслевой конфигурации"
+          "text": "Медленная работа баз",
+          "url": "https://corp-portal.tula.scloud.ru/docs/it999instrukcii-po-katalogu-uslug999medlennaya-rabota/medlennaya-rabota-baz-novaya-versiya-reglamenta/"
         }
       ],
       "priority": 4
     },
-    "телефония": {
+    "Сводная таблица переходных обновлений": {
       "links": [
         {
-          "text": "Обзор (зоны ответственных, требования и т.д.)",
-          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/telefoniya-v-1s-obzor-i-zona-otvetstvennosti/"
-        },
-        {
-          "text": "В конфигурации «Салон Красоты»",
-          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/nastrojka-telefonii-v-konfiguraczii-salon-krasoty/"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/nastrojka-telefonii-ot-dom-ru-na-primere-unf/",
-          "text": "от Дом.РУ на примере УНФ"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/nastrojka-telefonii-ot-megafon-na-primere-unf/",
-          "text": "от Мегафон на примере УНФ"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/nastrojka-ip-atc-mango-office-s-1s-rarus-integracziya-s-oblachnoj-telefoniej-upravlenie-nashej-firmoj/",
-          "text": "IP-АТС Mango Office с 1С-Рарус"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-telefonii/prostye-zvonki/",
-          "text": "Базовый механизм \"простые звонки\""
+          "text": "Сводная таблица переходных обновлений",
+          "url": "https://corp-portal.tula.scloud.ru/docs/konsultaciya-po-obnovleniyu/svodnaya-tablicza-perehodnyh-obnovlenij/"
         }
       ],
-      "quickAnswer": "Сборка статей по теме телефония",
-      "priority": 3
-    },
-    "Mag1C": {
       "priority": 3,
-      "links": [
-        {
-          "text": "Mag1C (Обзорная статья)",
-          "url": "https://corp-portal.tula.scloud.ru/docs/servisy-its/mag1c/"
-        },
-        {
-          "text": "Описание с ИТС",
-          "url": "https://portal.1c.ru/applications/1C-MAG"
-        },
-        {
-          "text": "Скачать расширения",
-          "url": "https://download.mag1c.ru/applications/download"
-        }
-      ],
-      "quickAnswer": "Веб-витрина — это сайт с перечнем товаров и возможностью приема заявок от клиентов. Всё работает, как привычные сайты интернет-магазинов."
+      "quickAnswer": ""
     },
-    "Классификаторы 1С": {
+    "Сложности работы на Linux RDP": {
+      "quickAnswer": "Особенности и типичные проблемы при работе через удалённый рабочий стол на Linux.",
+      "priority": 2,
       "links": [
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/zagruzka-obnovleniya-spravochnikov/programmnoe-sredstvo-klassifikatory-1s/",
-          "text": "Программное средство «Классификаторы 1С»"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/zagruzka-obnovleniya-spravochnikov/obnovlenie-kladr-fias/",
-          "text": "Обновление КЛАДР (ФИАС)"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/zagruzka-obnovleniya-spravochnikov/zagruzka-spravochnika-okof/",
-          "text": "Загрузка справочника ОКОФ"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/zagruzka-obnovleniya-spravochnikov/zagruzka-spravochnika-enaof/",
-          "text": "Загрузка справочника ЕНАОФ"
-        },
-        {
-          "text": "Загрузка МРОТ",
-          "url": "https://corp-portal.tula.scloud.ru/docs/zagruzka-obnovleniya-spravochnikov/zagruzka-mrot/"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/katalogi-s-zagruzkoj-obnovlenij-konfiguraczij-i-spravochnikov/",
-          "text": "Каталоги с загрузкой обновлений и справочников"
+          "url": "https://corp-portal.tula.scloud.ru/docs/linux-kontur/slozhnosti-raboty-na-linuxrdp/",
+          "text": "Linux RDP"
         }
-      ],
-      "priority": 5,
-      "quickAnswer": "Классификаторы 1С (КЛАДР/ФИАС, банки, ОКОФ, ЕНАОФ, МРОТ и др.) загружают и обновляют через «Администрирование → Интернет-поддержка и сервисы → Классификаторы и курсы валют» или через приложение «Классификаторы 1С». Для адресного классификатора есть отдельные каталоги на clusterfs."
+      ]
     },
-    "Работа с ЭЦП": {
-      "quickAnswer": "Регламент действий сотрудников при работе с электронной цифровой подписью (получение, использование, проблемы).",
+    "Перенос базы в облако": {
       "links": [
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-zaprosam-polzovatelej/reglament-dejstvij-sotrudnikov-pri-rabote-s-eczp/",
-          "text": "Регламент действий при работе с ЭЦП"
+          "url": "https://corp-portal.tula.scloud.ru/docs/perenos-bazy-v-oblako/perenos-bazy-v-oblako/",
+          "text": "Перенос базы в облако"
+        },
+        {
+          "text": "Чек-лист проверки после переносов баз",
+          "url": "https://corp-portal.tula.scloud.ru/docs/perevod-v-sql/chek-list-proverki-posle-perenosov-baz/"
+        },
+        {
+          "text": "Ошибка RecalcTotals при переносе в облако",
+          "url": "https://corp-portal.tula.scloud.ru/docs/hranenie-oshibok-2026/oshibka-nachalo-seansa-s-informaczionnoj-bazoj-zapreshheno-recalctotals-pri-perenose-bazy-v-oblako/"
         }
       ],
+      "quickAnswer": "Перенос базы в облако: выгрузка (.dt / data_dump), загрузка, особенности типовых и КОРП. После переноса — чек-лист проверки; типичная ошибка при конвертации — RecalcTotals («Начало сеанса запрещено»).",
       "priority": 4
+    },
+    "Общие принципы работы IT отдела": {
+      "quickAnswer": "Основные принципы организации работы IT-отдела, зоны ответственности и правила взаимодействия.",
+      "links": [
+        {
+          "text": "Общие принципы работы IT",
+          "url": "https://corp-portal.tula.scloud.ru/docs/organizacionnaya-informaciya-otdela/obshhie-princzipy-raboty-it-otdela/"
+        }
+      ],
+      "priority": 5
     },
     "rphost": {
-      "priority": 4,
+      "quickAnswer": "rphost — рабочий процесс кластера серверов 1С (rphost.exe). Высокая нагрузка/зависания часто связаны с производительностью базы или ресурсами сервера. Перезапуск процессов на Windows — около 1:15, на Linux — 00:00; полный перезапуск по воскресеньям.",
       "links": [
         {
           "text": "Перезапуск сервера 1С Предприятия",
@@ -246,18 +540,17 @@
           "url": "https://corp-portal.tula.scloud.ru/docs/administrirovanie-sistem-na-1s/spisok-rabochih-proczessov/"
         },
         {
-          "text": "Медленная работа баз (новая версия регламента)",
-          "url": "https://corp-portal.tula.scloud.ru/docs/it999instrukcii-po-katalogu-uslug999medlennaya-rabota/medlennaya-rabota-baz-novaya-versiya-reglamenta/"
+          "url": "https://corp-portal.tula.scloud.ru/docs/it999instrukcii-po-katalogu-uslug999medlennaya-rabota/medlennaya-rabota-baz-novaya-versiya-reglamenta/",
+          "text": "Медленная работа баз (новая версия регламента)"
         }
       ],
-      "quickAnswer": "rphost — рабочий процесс кластера серверов 1С (rphost.exe). Высокая нагрузка/зависания часто связаны с производительностью базы или ресурсами сервера. Перезапуск процессов на Windows — около 1:15, на Linux — 00:00; полный перезапуск по воскресеньям."
+      "priority": 4
     },
     "Мобильное приложение": {
-      "priority": 3,
       "links": [
         {
-          "text": "1С:Сканер чеков",
-          "url": "https://corp-portal.tula.scloud.ru/docs/servisy-its/1sskaner-chekov/"
+          "url": "https://corp-portal.tula.scloud.ru/docs/servisy-its/1sskaner-chekov/",
+          "text": "1С:Сканер чеков"
         },
         {
           "text": "Настройка мобильного приложения iCRM",
@@ -272,628 +565,98 @@
           "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-podklyucheniya-k-oblaku/mobilnoe-prilozhenie-1s-zakazy-nastrojka/"
         },
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-podklyucheniya-k-oblaku/nastrojka-mobilnogo-prilozheniya-mobilnaya-buhgalteriya/",
-          "text": "Мобильная бухгалтерия"
+          "text": "Мобильная бухгалтерия",
+          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-podklyucheniya-k-oblaku/nastrojka-mobilnogo-prilozheniya-mobilnaya-buhgalteriya/"
         },
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/torgovoe-oborudovanie-new/nastrojka-sinhronizaczii-1smobilnaya-kassa/",
-          "text": "1С:Мобильная касса"
+          "text": "1С:Мобильная касса",
+          "url": "https://corp-portal.tula.scloud.ru/docs/torgovoe-oborudovanie-new/nastrojka-sinhronizaczii-1smobilnaya-kassa/"
         }
       ],
+      "priority": 3,
       "quickAnswer": "Сборка инструкций по настройке 1С с мобильными приложениями"
     },
-    "Регламентные задания": {
-      "quickAnswer": "Инструкция по включению, согласованию и настройке регламентных (фоновых) заданий в клиент-серверных базах 1С.",
-      "links": [
-        {
-          "text": "Процедуры включения регламентных заданий",
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-s-sql/proczedury-vklyucheniya-ili-soglasovaniya-vklyucheniya-reglamentnyh-zadanij-dlya-klient-servernyh-baz-v-servise/"
-        }
-      ],
-      "priority": 3
-    },
-    "Функционал АРМ оператора SCOP": {
-      "links": [
-        {
-          "text": "Функционал АРМ оператора SCOP",
-          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/funkczional-arm-operatora-scop/"
-        },
-        {
-          "text": "Получить срез таблицы (Контекстное меню)",
-          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/funkczional-arm-operatora-scop/#bazy_dannyh"
-        }
-      ],
-      "quickAnswer": "SCOP (service cloud operator program) — автоматизированное рабочее место оператора. СКОП предназначен для оперативного решения несложных технических запросов/проблем пользователей клиентской службой без составления заявок.",
-      "priority": 3
-    },
-    "Публикация баз и сервисов": {
-      "quickAnswer": "OData – универсальный протокол для работы с данными (чтение, запись, фильтрация)\nWeb-сервисы (SOAP) – классический формат обмена, использует XML\nHTTP-сервисы – более современный и простой способ, чаще всего работает с JSON\nВ статье: \"Как узнать имя публикации\"; \"Как узнать название (alias) сервиса\"; \"Создание анонимной публикации\"; \"Проверка работоспособности сервиса\"; \"Подключение к сервисам\"",
-      "priority": 3,
-      "links": [
-        {
-          "text": "Публикация баз и сервисов 1С: WEB, HTTP, OData",
-          "url": "https://corp-portal.tula.scloud.ru/docs/publikaciya-servisov/publikacziya-informaczionnyh-baz-web-i-http-servisov/"
-        }
-      ]
-    },
-    "Тонкий клиент": {
-      "quickAnswer": "Тонкий клиент 1С — приложение для запуска баз через web-публикацию. Установка на Windows и Linux, настройка доступа, типичные ошибки (в т.ч. «Не найден Data1.cab» при кириллице в пути — перенести инсталлятор в путь без кириллицы).",
-      "links": [
-        {
-          "text": "Настройка доступа через тонкий клиент",
-          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-podklyucheniya-k-oblaku/nastrojka-dostupa-cherez-tonkij-klient/"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-podklyucheniya-k-oblaku/ustanovka-tonkogo-klienta-na-linux/",
-          "text": "Установка тонкого клиента на Linux"
-        },
-        {
-          "text": "Диагностика проблем с подключением",
-          "url": "https://corp-portal.tula.scloud.ru/docs/otsutstvuet-podklyuchenie-k-baze/diagnostika-problem-s-podklyucheniem/"
-        },
-        {
-          "text": "Подключение к облаку",
-          "url": "https://corp-portal.tula.scloud.ru/docs/nastrojka-podklyucheniya-k-oblaku/podklyuchenie-k-oblaku/"
-        }
-      ],
-      "priority": 4
-    },
-    "Виртуальный диск W": {
-      "quickAnswer": "Виртуальный диск W  — это логическое пространство для хранения файлов,  которое имитирует работу обычного диска, но физически располагается на удалённых серверах",
-      "priority": 3,
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-diskom-w/chto-takoe-disk-w/",
-          "text": "Виртуальный диск W"
-        },
-        {
-          "url": "https://scloud.ru/techinfo_1c_online/diskovoe-prostranstvo/nastroyka-i-ispolzovanie-virtualnogo-diska-w/",
-          "text": "Статья для клиентов"
-        }
-      ]
-    },
-    "Настройка сканеров": {
-      "priority": 3,
-      "links": [
-        {
-          "text": "Основная статья (обзор)",
-          "url": "https://corp-portal.tula.scloud.ru/docs/torgovoe-oborudovanie-new/nastrojka-skanerov-dlya-to-v-1s/"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/servisy-its/1sskaner-chekov/",
-          "text": "1С:Сканер чеков"
-        }
-      ],
-      "quickAnswer": ""
-    },
-    "Namespace": {
-      "links": [
-        {
-          "text": "АРМ СКОП",
-          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/funkczional-arm-operatora-scop/"
-        }
-      ],
-      "priority": 2,
-      "quickAnswer": "Namespace — группа пользователей, объединённая общими ресурсами (права, базы, настройки)."
-    },
-    "Тестовый аккаунт облака для сотрудников": {
-      "priority": 2,
-      "quickAnswer": "Порядок получения и использования тестовых облачных аккаунтов сотрудниками для тестирования и обучения.",
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/informaciya-dlya-sotrudnikov/testovyj-akkaunt-oblaka-dlya-sotrudnikov/",
-          "text": "Тестовый аккаунт облака"
-        }
-      ]
-    },
-    "Перенос базы в облако": {
-      "priority": 4,
-      "links": [
-        {
-          "text": "Перенос базы в облако",
-          "url": "https://corp-portal.tula.scloud.ru/docs/perenos-bazy-v-oblako/perenos-bazy-v-oblako/"
-        },
-        {
-          "text": "Чек-лист проверки после переносов баз",
-          "url": "https://corp-portal.tula.scloud.ru/docs/perevod-v-sql/chek-list-proverki-posle-perenosov-baz/"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/hranenie-oshibok-2026/oshibka-nachalo-seansa-s-informaczionnoj-bazoj-zapreshheno-recalctotals-pri-perenose-bazy-v-oblako/",
-          "text": "Ошибка RecalcTotals при переносе в облако"
-        }
-      ],
-      "quickAnswer": "Перенос базы в облако: выгрузка (.dt / data_dump), загрузка, особенности типовых и КОРП. После переноса — чек-лист проверки; типичная ошибка при конвертации — RecalcTotals («Начало сеанса запрещено»)."
-    },
-    "Информационно-технологическое сопровождение": {
-      "links": [
-        {
-          "text": "1С ИТС",
-          "url": "https://corp-portal.tula.scloud.ru/docs/servisy-its/informaczionno-tehnologicheskoe-soprovozhdenie/"
-        }
-      ],
-      "priority": 3,
-      "quickAnswer": ""
-    },
-    "Обновление баз": {
-      "quickAnswer": "ТП обновляет базы по запросу только в период отчётности или по VIP-подписке. В остальных случаях пользователь обновляет самостоятельно через Автоматизатор, конфигуратор или автообновление в ЛК. Есть исключения — см. регламент.",
-      "links": [
-        {
-          "text": "Регламент по обновлению баз",
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-obnovleniyam-baz-i-platformy/reglament-po-obnovleniyu-baz/"
-        },
-        {
-          "text": "Автоматическое обновление баз",
-          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/avtomaticheskoe-obnovlenie-baz-2/"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-1s/diagnostika-oshibok-baz-na-avtoobnovlenii/",
-          "text": "Диагностика ошибок баз на автообновлении"
-        },
-        {
-          "text": "Автоматизатор обновлений",
-          "url": "https://corp-portal.tula.scloud.ru/docs/konsultaciya-po-obnovleniyu/avtomatizator-obnovlenij/"
-        },
-        {
-          "text": "Резервные копии Автоматизатора",
-          "url": "https://corp-portal.tula.scloud.ru/docs/kopiya-bazy/rezervnye-kopii-prilozheniya-obnovlenie-1s/"
-        }
-      ],
-      "priority": 4
-    },
     "Кэш 1С": {
+      "priority": 4,
+      "quickAnswer": "Очистка локального кэша 1С помогает при странном поведении клиента, ошибках после обновления или «залипших» формах. Для файловых баз на диске W — очистка временных файлов и журналов через АРМ (v8i → Очистить кэш). При медленной работе дополнительно смотрите сетевую диагностику.",
       "links": [
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/ochistka-diska-w/ochistka-diskovogo-prostranstva/",
-          "text": "Очистка дискового пространства (кэш, временные, журналы) (для файловых баз)"
+          "text": "Очистка дискового пространства (кэш, временные, журналы) (для файловых баз)",
+          "url": "https://corp-portal.tula.scloud.ru/docs/ochistka-diska-w/ochistka-diskovogo-prostranstva/"
         },
         {
           "url": "https://corp-portal.tula.scloud.ru/docs/it999instrukcii-po-katalogu-uslug999medlennaya-rabota/medlennaya-rabota-baz-novaya-versiya-reglamenta/",
           "text": "Медленная работа баз (диагностика)"
         },
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/otsutstvuet-podklyuchenie-k-baze/diagnostika-problem-s-podklyucheniem/",
-          "text": "Диагностика проблем с подключением"
-        }
-      ],
-      "quickAnswer": "Очистка локального кэша 1С помогает при странном поведении клиента, ошибках после обновления или «залипших» формах. Для файловых баз на диске W — очистка временных файлов и журналов через АРМ (v8i → Очистить кэш). При медленной работе дополнительно смотрите сетевую диагностику.",
-      "priority": 4
-    },
-    "Диагностика обменов запросов 1С": {
-      "priority": 4,
-      "quickAnswer": "ТП выполняет только диагностику доступности и фиксацию факта отправки/получения HTTPS-запросов из 1С (обмен с сайтом, ЕГАИС и т.п.). Тело запроса не анализируется — данные передаются программисту клиента. Нужна база на сервере с отладкой, права Администратора и настройка прокси mitmproxy (prod-infra-web-mitmproxy-1.foss.scloud.local:8080). После сбора — обязательно отключить прокси.",
-      "links": [
-        {
-          "text": "Диагностика обменов запросов 1С",
-          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-1s/diagnostika-obmenov-zaprosov-1s/"
+          "text": "Диагностика проблем с подключением",
+          "url": "https://corp-portal.tula.scloud.ru/docs/otsutstvuet-podklyuchenie-k-baze/diagnostika-problem-s-podklyucheniem/"
         }
       ]
     },
-    "Сжатие баз": {
-      "quickAnswer": "Инструкция по сжатию информационных баз 1С для уменьшения размера и оптимизации.",
-      "links": [
-        {
-          "text": "Сжатие баз",
-          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-sql/szhatie-baz/"
-        }
-      ],
-      "priority": 3
-    },
-    "Принципы корпоративной культуры": {
-      "priority": 5,
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/organizacionnaya-informaciya-otdela/princzipy-korporativnoj-kultury/",
-          "text": "Корпоративная культура"
-        }
-      ],
-      "quickAnswer": "Основные ценности, нормы поведения и правила взаимодействия сотрудников. Формирует стандарты общения и рабочую среду."
-    },
-    "Отладка": {
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-sql/otladka-po-http/",
-          "text": "Отладка по HTTP"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/kopiya-bazy/predostavlenie-kopii-klient-servernoj-ib/",
-          "text": "Предоставление копии клиент-серверной ИБ (для отладки)"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-s-sql/pravila-po-rabotam-s-zayavkami-s-oshibkami-profilya-bezopasnosti/",
-          "text": "Ошибки профиля безопасности"
-        }
-      ],
-      "priority": 4,
-      "quickAnswer": "В сервисе отладка предоставляется по протоколу HTTP. Настраивать отладку необходимо в сеансе пользователя. Для файловых баз HTTP-отладка недоступна — нужен перенос в клиент-сервер на контур с отладкой."
-    },
     "Эскалация на 2-ю линию": {
+      "quickAnswer": "Порядок эскалации заявок на вторую линию: когда передавать, как описывать, что проверяет 2-я линия.",
       "priority": 4,
       "links": [
         {
           "text": "Эскалация заявок на вторую линию",
           "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-po-zayavkam/eskalacziya-zayavok-na-vtoruyu-liniyu/"
         }
-      ],
-      "quickAnswer": "Порядок эскалации заявок на вторую линию: когда передавать, как описывать, что проверяет 2-я линия."
-    },
-    "Медленная работа баз": {
-      "quickAnswer": "Диагностика и действия при низкой производительности информационных баз (новая версия регламента).",
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/it999instrukcii-po-katalogu-uslug999medlennaya-rabota/medlennaya-rabota-baz-novaya-versiya-reglamenta/",
-          "text": "Медленная работа баз"
-        }
-      ],
-      "priority": 4
-    },
-    "techsupport": {
-      "priority": 3,
-      "quickAnswer": "techsupport — это пользователь от личного кабинета scloud.ru, все взаимодействия происходят оттуда. Зайти можно через ЛКМ.\nВсе базы создаются на служебном узле sql-pg-ns999.\nУдаление баз производится через личный кабинет.",
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/instrumenty-servisa/rabota-s-sluzhebnymi-bazami-cherez-techsupport/",
-          "text": "Работа с служебными базами через techsupport"
-        }
       ]
     },
-    "Выгрузка информационных баз пользователю": {
-      "priority": 3,
-      "quickAnswer": "Порядок и правила выгрузки информационных баз по запросу пользователя, в том числе на файлообменник.",
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-zaprosam-polzovatelej/vygruzka-informaczionnyh-baz-polzovatelyu/",
-          "text": "Выгрузка информационных баз пользователю"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/kopiya-bazy/vygruzka-baz-na-fajloobmennik/",
-          "text": "Выгрузка баз на файлообменник"
-        }
-      ]
-    },
-    "Торговое оборудование": {
-      "quickAnswer": "",
-      "priority": 3,
-      "links": [
-        {
-          "text": "Обзор",
-          "url": "https://corp-portal.tula.scloud.ru/docs/torgovoe-oborudovanie-new/konsultacziya-i-podklyuchenie-torgovogo-oborudovaniya/"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/torgovoe-oborudovanie-new/proczess-nastrojki-to/",
-          "text": "Процесс настройки и драйверы ТО"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/torgovoe-oborudovanie-new/osnovnye-oshibki-pri-rabote-s-to/",
-          "text": "Основные ошибки при работе с ТО"
-        }
-      ]
-    },
-    "Общие принципы работы IT отдела": {
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/organizacionnaya-informaciya-otdela/obshhie-princzipy-raboty-it-otdela/",
-          "text": "Общие принципы работы IT"
-        }
-      ],
+    "Принципы корпоративной культуры": {
       "priority": 5,
-      "quickAnswer": "Основные принципы организации работы IT-отдела, зоны ответственности и правила взаимодействия."
-    },
-    "Ошибка профиля безопасности": {
-      "quickAnswer": "Ошибка возникает, когда сервер 1С пытается выполнить действие, запрещённое текущим профилем безопасности. Нужно проверить настройки профиля или эскалировать.",
+      "quickAnswer": "Основные ценности, нормы поведения и правила взаимодействия сотрудников. Формирует стандарты общения и рабочую среду.",
       "links": [
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-s-sql/pravila-po-rabotam-s-zayavkami-s-oshibkami-profilya-bezopasnosti/",
-          "text": "Ошибки профиля безопасности"
-        }
-      ],
-      "priority": 2
-    },
-    "Вопросы, требующие передачи заявки в другой отдел": {
-      "priority": 3,
-      "quickAnswer": "Список ситуаций и критериев, когда заявку необходимо передать в другой отдел. Содержит процедуру передачи.",
-      "links": [
-        {
-          "text": "Передача заявок между отделами",
-          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-po-zayavkam/voprosy-trebuyushhie-peredachi-zayavki-v-drugoj-otdel/"
+          "text": "Корпоративная культура",
+          "url": "https://corp-portal.tula.scloud.ru/docs/organizacionnaya-informaciya-otdela/princzipy-korporativnoj-kultury/"
         }
       ]
     },
-    "Поиск причин отсутствия обновления базы": {
-      "quickAnswer": "Диагностика и устранение причин, по которым база не обновляется по подписке на автообновление.",
+    "Работы 2-й линии": {
       "links": [
         {
-          "url": "https://corp-portal.tula.scloud.ru/docs/rabota-s-1s/poisk-prichin-otsutstviya-obnovleniya-bazy-po-podpiske-na-avtoobnovlenie-perejti-k-konczu-metadannyh/",
-          "text": "Диагностика отсутствия обновления"
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-zaprosam-polzovatelej/platnye-raboty/",
+          "text": "Платные работы"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-po-zaprosam-polzovatelej/lokalnaya-1s/",
+          "text": "Локальная 1С"
+        },
+        {
+          "text": "Привлечение 1С-программистов",
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-po-zayavkam/privlechenie-1s-programmistov-dlya-resheniya-zadach-it-ili-1s-konsultantov/"
+        },
+        {
+          "url": "https://corp-portal.tula.scloud.ru/docs/reglamenty-raboty-po-zayavkam/eskalacziya-zayavok-na-vtoruyu-liniyu/",
+          "text": "Эскалация на 2-ю линию"
         }
       ],
+      "quickAnswer": "1-я линия описывает эскалацию в чате «Рабочие вопросы». 2-я линия проверяет задачу и либо согласует эскалацию, либо даёт рекомендации (что ещё проверить / как исправить).",
       "priority": 3
-    },
-    "Печать": {
-      "quickAnswer": "Проблемы печати из 1С (в т.ч. через RDP/LRDP) чаще связаны с принтером на стороне пользователя, драйверами или ограничениями удалённого рабочего стола. Проверьте: идёт ли печать локально из Блокнота или Word — если нет, клиенту нужно обновить драйверы принтера. Если печать не работает в RDP — аналогично проверьте печать через Блокнот в той же сессии; по результату будет понятно, проблема в принтере или в 1С. В 1С принтер должен быть выбран по умолчанию.",
-      "priority": 3,
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/linux-kontur/slozhnosti-raboty-na-linuxrdp/",
-          "text": "Сложности работы на LinuxRDP"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/otsutstvuet-podklyuchenie-k-baze/diagnostika-problem-s-podklyucheniem/",
-          "text": "Диагностика проблем с подключением"
-        }
-      ]
-    },
-    "График": {
-      "priority": 3,
-      "quickAnswer": "",
-      "links": [
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/dolzhnostnye-obyazannosti/dezhurnyj-speczialist-tp/",
-          "text": "График дежурств отделов компании"
-        },
-        {
-          "url": "https://corp-portal.tula.scloud.ru/docs/organizacionnaya-informaciya-otdela/grafik-otpuskov-it-tehpodderzhka-2025-g/",
-          "text": "Отпуска тех.поддержки"
-        }
-      ]
     }
   },
   "synonyms": {
-    "techsupport": [
-      "техсапорт",
-      "служебный пользователь",
-      "служебный акк",
-      "tech",
-      "support"
+    "Эскалация на 2-ю линию": [
+      "эскалация",
+      "на 2 линию",
+      "2-я линия",
+      "передать на вторую",
+      "эскалировать"
     ],
-    "заявка": [
-      "обращение",
-      "тикет",
-      "задача",
-      "инцидент"
-    ],
-    "Тонкий клиент": [
-      "тонкий клиент",
-      "тк",
-      "установка тк",
-      "data1.cab",
-      "кириллица в пути",
-      "тонкий клиент linux",
-      "запуск тонкого клиента",
-      "тонкий",
-      "установка тонкого клиента",
-      "тонкий клиент windows",
-      "настройка тонкого клиента",
-      "доступ через тонкий клиент"
-    ],
-    "Классификаторы 1С": [
-      "классификатор",
-      "классификаторы",
-      "классификатор 1с",
-      "классификаторы 1с",
-      "кладр",
-      "фиас",
-      "адресный классификатор",
-      "обновление классификатора",
-      "окоф",
-      "енаоф",
-      "мрот",
-      "классификатор банков",
-      "загрузка классификатора",
-      "обновление кладр",
-      "обновление фиас",
-      "программное средство классификаторы"
-    ],
-    "подпись": [
-      "эцп",
-      "электронная подпись"
-    ],
-    "Поиск баз и ЭЦП удалённого пользователя": [
-      "найти базу пользователя",
-      "эцп удалённого",
-      "базы удалённого пользователя"
-    ],
-    "СЛК": [
-      "лицензирование 1с",
-      "слк",
-      "ошибка лицензии",
-      "лицензия",
-      "система лицензирования",
-      "перенос слк",
-      "размещение слк"
-    ],
-    "Тестовый аккаунт облака для сотрудников": [
-      "создание акк",
-      "тест ЛК"
-    ],
-    "база": [
-      "информационная база",
-      "иб",
-      "база данных",
-      "1с база"
-    ],
-    "Обновление баз": [
-      "апдейт баз",
-      "обновлению баз",
-      "обновление базы",
-      "обновление до проф",
-      "патч",
-      "обновить базу",
-      "обновлени",
-      "автоматизатор",
-      "автообновление"
-    ],
-    "VPN": [
-      "vpn",
-      "впн",
-      "vpn key",
-      "vpn ключ",
-      "подключение vpn",
-      "разрывы vpn"
-    ],
-    "отчётность": [
-      "отчетность",
-      "отчеты",
-      "финансовая отчетность",
-      "налоговая отчетность"
-    ],
-    "синхронизация": [
-      "синхрон",
-      "обмен данными",
-      "репликация"
-    ],
-    "Приоритизация обращений": [
-      "приоритет заявок",
-      "приоритизация",
-      "приоритеты обращений"
-    ],
-    "Работа с ЭЦП": [
-      "эцп",
-      "электронная подпись",
-      "цифровая подпись",
-      "электронно-цифровая подпись",
-      "работа с эцп"
-    ],
-    "облако": [
-      "cloud",
-      "облачный сервис"
-    ],
-    "rphost": [
-      "rphost",
-      "рпхост",
-      "рабочий процесс",
-      "процесс rphost",
-      "нагрузка rphost"
-    ],
-    "обмен": [
-      "синхронизация",
-      "обмен данными",
-      "обмен запросов",
-      "обмен 1с"
-    ],
-    "Маркировка и ЕГАИС": [
-      "маркировка",
-      "егаис",
-      "гиис дмдк",
-      "гиис",
-      "дмдк",
-      "честный знак",
-      "маркируемая продукция",
-      "слк маркировка",
-      "утм",
-      "настройка егаис",
-      "егаис в 1с",
-      "алкоголь",
-      "маркировка честный знак",
-      "маркировк",
-      "маркировкы"
-    ],
-    "регламент": [
-      "инструкция",
-      "правила",
-      "процедура"
-    ],
-    "Сложности работы на Linux RDP": [
-      "linux rdp",
-      "linuxrdp",
-      "rdp linux",
-      "удалённый рабочий стол linux"
-    ],
-    "Личный кабинет менеджера": [
-      "лкм",
-      "lkm",
-      "krv",
-      "кабинет менеджера"
-    ],
-    "Namespace": [
-      "ns",
-      "name space",
-      "неймспейс",
-      "namespace"
-    ],
-    "Функционал АРМ оператора SCOP": [
-      "арм",
-      "скоп",
-      "Срез базы"
-    ],
-    "Ошибка профиля безопасности": [
-      "профиль безопасности",
-      "ошибка профиля",
-      "security profile",
-      "профиль 1с"
-    ],
-    "Диагностика ошибок синхронизации": [
-      "синхронизация",
-      "ошибка синхронизации",
-      "синхрон",
-      "обмен данными"
-    ],
-    "Торговое оборудование": [
-      "ТО",
-      "то ошибки",
-      "то настройка"
-    ],
-    "Настройка сканеров": [
-      "сканер",
-      "сканера",
-      "сканеры"
-    ],
-    "Медленная работа баз": [
-      "зависает",
-      "низкая производительность",
-      "медленно работает",
-      "тормозит",
-      "зависает база",
-      "rphost",
-      "производительность",
-      "медленно",
-      "долго грузится",
-      "медленная работа"
-    ],
-    "Mag1C": [
-      "маг1с",
-      "мэджик",
-      "маг 1с",
-      "mag 1c"
-    ],
-    "телефония": [
-      "Дом.ру",
-      "мегафон",
-      "atc",
-      "телефония",
-      "телефони",
-      "телефониа",
-      "телефониы"
-    ],
-    "Выгрузка информационных баз пользователю": [
-      "выгрузка баз",
-      "выгрузить базу",
-      "выгрузка иб",
-      "база на файлообменник"
-    ],
-    "Кэш 1С": [
-      "кэш",
-      "кеш",
-      "очистка кэша",
-      "очистить кэш",
-      "локальный кэш",
-      "cache",
-      "сброс кэша"
-    ],
-    "1с": [
-      "1с предприятие",
-      "1с бухгалтерия",
-      "1с платформа",
-      "1с конфигурация"
-    ],
-    "Принципы корпоративной культуры": [
-      "Корп",
-      "культура",
-      "корп культура"
-    ],
-    "Виртуальный диск W": [
-      "диск W",
-      "W",
-      "Сетевой диск"
+    "Мобильное приложение": [
+      "мобилка",
+      "мобилки",
+      "1с мобил",
+      "настройка мобил",
+      "1с заказы",
+      "1с мой бизнес",
+      "мой бизнес",
+      "мобильная бух",
+      "мобильная касса",
+      "касса мобил",
+      "мобил касса"
     ],
     "Диагностика обменов запросов 1С": [
       "диагностика обменов",
@@ -913,95 +676,11 @@
       "перехват запросов 1с",
       "диагностика трафика 1с"
     ],
-    "производительность": [
-      "медленная",
-      "кеш",
-      "тормозит",
-      "rphost",
-      "медленно",
-      "оптимизация",
-      "кэш",
-      "ускорение"
-    ],
-    "лицензия": [
-      "лицензирование",
-      "активация",
-      "ключ",
-      "слк"
-    ],
-    "Вопросы, требующие передачи заявки в другой отдел": [
-      "передачи заявки в другой отдел",
-      "передача обращения в другой отдел",
-      "вопрос в другой отдел",
-      "1с консультанты",
-      "ИТС",
-      "Программисты 1С",
-      "консультанты",
-      "перевод на ос",
-      "переводнаос",
-      "передача обращения",
-      "передачи наряда"
-    ],
-    "Печать": [
-      "печать",
-      "принтер",
-      "печать lrdp",
-      "печать rdp",
-      "не печатает",
-      "проблема печати",
-      "настройка печати",
-      "печать из 1с"
-    ],
-    "логирование": [
-      "лог",
-      "логи",
-      "логирование http",
-      "логирование https",
-      "http лог",
-      "логирование запросов"
-    ],
-    "обновление": [
-      "апдейт",
-      "обновить",
-      "обновиться",
-      "патч",
-      "версия"
-    ],
-    "Регламентные задания": [
-      "рег задания",
-      "рег.задания",
-      "фоновые задания",
-      "регламентные",
-      "включение регламентных"
-    ],
-    "эцп": [
-      "электронная подпись",
-      "цифровая подпись",
-      "электронно цифровая подпись"
-    ],
-    "График": [
-      "Отпуск",
-      "каникулы",
-      "график",
-      "отпуска",
-      "отпуски",
-      "смен",
-      "смены",
-      "графика",
-      "графикы"
-    ],
-    "Мобильное приложение": [
-      "мобилка",
-      "мобилки",
-      "1с мобил",
-      "настройка мобил",
-      "1с заказы",
-      "1с мой бизнес",
-      "мой бизнес",
-      "мобильная бух",
-      "мобильная касса",
-      "касса мобил",
-      "мобил касса"
+    "Mag1C": [
+      "маг1с",
+      "мэджик",
+      "маг 1с",
+      "mag 1c"
     ],
     "Перенос базы в облако": [
       "перенос базы",
@@ -1013,28 +692,35 @@
       "развертывание базы",
       "перенос иб"
     ],
-    "VRD и публикация": [
-      "vrd",
-      "врд",
-      "публикация",
-      "публикация базы",
-      "web сервис",
-      "http сервис",
-      "публикация иб"
+    "Ошибка профиля безопасности": [
+      "профиль безопасности",
+      "ошибка профиля",
+      "security profile",
+      "профиль 1с"
     ],
-    "Сжатие баз": [
-      "сжать базу",
-      "сжатие",
-      "уменьшение размера базы"
+    "Медленная работа баз": [
+      "зависает",
+      "низкая производительность",
+      "медленно работает",
+      "тормозит",
+      "зависает база",
+      "rphost",
+      "производительность",
+      "медленно",
+      "долго грузится",
+      "медленная работа"
     ],
-    "Информационно-технологическое сопровождение": [
-      "ИТС",
-      "1С ИТС",
-      "1С:КП",
-      "1С КП",
-      "1С:ИТС",
-      "Сервисы 1С",
-      "Сервисы ИТС"
+    "обмен": [
+      "синхронизация",
+      "обмен данными",
+      "обмен запросов",
+      "обмен 1с"
+    ],
+    "Namespace": [
+      "ns",
+      "name space",
+      "неймспейс",
+      "namespace"
     ],
     "Публикация баз и сервисов": [
       "OData",
@@ -1051,12 +737,214 @@
       "odataа",
       "odataы"
     ],
-    "ошибка": [
-      "проблема",
-      "сбой",
-      "неисправность",
-      "баг",
-      "глюк"
+    "Обновление баз": [
+      "апдейт баз",
+      "обновлению баз",
+      "обновление базы",
+      "обновление до проф",
+      "патч",
+      "обновить базу",
+      "обновлени",
+      "автоматизатор",
+      "автообновление"
+    ],
+    "Приоритизация обращений": [
+      "приоритет заявок",
+      "приоритизация",
+      "приоритеты обращений"
+    ],
+    "производительность": [
+      "медленная",
+      "кеш",
+      "тормозит",
+      "rphost",
+      "медленно",
+      "оптимизация",
+      "кэш",
+      "ускорение"
+    ],
+    "СЛК": [
+      "лицензирование 1с",
+      "слк",
+      "ошибка лицензии",
+      "лицензия",
+      "система лицензирования",
+      "перенос слк",
+      "размещение слк"
+    ],
+    "синхронизация": [
+      "синхрон",
+      "обмен данными",
+      "репликация"
+    ],
+    "облако": [
+      "cloud",
+      "облачный сервис"
+    ],
+    "Кэш 1С": [
+      "кэш",
+      "кеш",
+      "очистка кэша",
+      "очистить кэш",
+      "локальный кэш",
+      "cache",
+      "сброс кэша"
+    ],
+    "Торговое оборудование": [
+      "ТО",
+      "то ошибки",
+      "то настройка"
+    ],
+    "Поиск баз и ЭЦП удалённого пользователя": [
+      "найти базу пользователя",
+      "эцп удалённого",
+      "базы удалённого пользователя"
+    ],
+    "отчётность": [
+      "отчетность",
+      "отчеты",
+      "финансовая отчетность",
+      "налоговая отчетность"
+    ],
+    "Классификаторы 1С": [
+      "классификатор",
+      "классификаторы",
+      "классификатор 1с",
+      "классификаторы 1с",
+      "кладр",
+      "фиас",
+      "адресный классификатор",
+      "обновление классификатора",
+      "окоф",
+      "енаоф",
+      "мрот",
+      "классификатор банков",
+      "загрузка классификатора",
+      "обновление кладр",
+      "обновление фиас",
+      "программное средство классификаторы"
+    ],
+    "Работа с ЭЦП": [
+      "эцп",
+      "электронная подпись",
+      "цифровая подпись",
+      "электронно-цифровая подпись",
+      "работа с эцп"
+    ],
+    "Настройка сканеров": [
+      "сканер",
+      "сканера",
+      "сканеры"
+    ],
+    "Информационно-технологическое сопровождение": [
+      "ИТС",
+      "1С ИТС",
+      "1С:КП",
+      "1С КП",
+      "1С:ИТС",
+      "Сервисы 1С",
+      "Сервисы ИТС"
+    ],
+    "обновление": [
+      "апдейт",
+      "обновить",
+      "обновиться",
+      "патч",
+      "версия"
+    ],
+    "VRD и публикация": [
+      "vrd",
+      "врд",
+      "публикация",
+      "публикация базы",
+      "web сервис",
+      "http сервис",
+      "публикация иб"
+    ],
+    "Виртуальный диск W": [
+      "диск W",
+      "W",
+      "Сетевой диск"
+    ],
+    "Тестовый аккаунт облака для сотрудников": [
+      "создание акк",
+      "тест ЛК"
+    ],
+    "регламент": [
+      "инструкция",
+      "правила",
+      "процедура"
+    ],
+    "Сложности работы на Linux RDP": [
+      "linux rdp",
+      "linuxrdp",
+      "rdp linux",
+      "удалённый рабочий стол linux"
+    ],
+    "Сжатие баз": [
+      "сжать базу",
+      "сжатие",
+      "уменьшение размера базы"
+    ],
+    "Личный кабинет менеджера": [
+      "лкм",
+      "lkm",
+      "krv",
+      "кабинет менеджера"
+    ],
+    "Работы 2-й линии": [
+      "работы 2 линии",
+      "2 линия",
+      "2-я линия",
+      "платные работы",
+      "привлечение программистов",
+      "локальная 1с"
+    ],
+    "rphost": [
+      "rphost",
+      "рпхост",
+      "рабочий процесс",
+      "процесс rphost",
+      "нагрузка rphost"
+    ],
+    "Маркировка и ЕГАИС": [
+      "маркировка",
+      "егаис",
+      "гиис дмдк",
+      "гиис",
+      "дмдк",
+      "честный знак",
+      "маркируемая продукция",
+      "слк маркировка",
+      "утм",
+      "настройка егаис",
+      "егаис в 1с",
+      "алкоголь",
+      "маркировка честный знак",
+      "маркировк",
+      "маркировкы"
+    ],
+    "Принципы корпоративной культуры": [
+      "Корп",
+      "культура",
+      "корп культура"
+    ],
+    "Диагностика ошибок синхронизации": [
+      "синхронизация",
+      "ошибка синхронизации",
+      "синхрон",
+      "обмен данными"
+    ],
+    "база": [
+      "информационная база",
+      "иб",
+      "база данных",
+      "1с база"
+    ],
+    "Функционал АРМ оператора SCOP": [
+      "арм",
+      "скоп",
+      "Срез базы"
     ],
     "Сводная таблица переходных обновлений": [
       "таблица",
@@ -1070,12 +958,68 @@
       "на вторую линию",
       "перевод на экспертов"
     ],
-    "Эскалация на 2-ю линию": [
-      "эскалация",
-      "на 2 линию",
-      "2-я линия",
-      "передать на вторую",
-      "эскалировать"
+    "Вопросы, требующие передачи заявки в другой отдел": [
+      "передачи заявки в другой отдел",
+      "передача обращения в другой отдел",
+      "вопрос в другой отдел",
+      "1с консультанты",
+      "ИТС",
+      "Программисты 1С",
+      "консультанты",
+      "перевод на ос",
+      "переводнаос",
+      "передача обращения",
+      "передачи наряда"
+    ],
+    "VPN": [
+      "vpn",
+      "впн",
+      "vpn key",
+      "vpn ключ",
+      "подключение vpn",
+      "разрывы vpn"
+    ],
+    "лицензия": [
+      "лицензирование",
+      "активация",
+      "ключ",
+      "слк"
+    ],
+    "Выгрузка информационных баз пользователю": [
+      "выгрузка баз",
+      "выгрузить базу",
+      "выгрузка иб",
+      "база на файлообменник"
+    ],
+    "Тонкий клиент": [
+      "тонкий клиент",
+      "тк",
+      "установка тк",
+      "data1.cab",
+      "кириллица в пути",
+      "тонкий клиент linux",
+      "запуск тонкого клиента",
+      "тонкий",
+      "установка тонкого клиента",
+      "тонкий клиент windows",
+      "настройка тонкого клиента",
+      "доступ через тонкий клиент"
+    ],
+    "Печать": [
+      "печать",
+      "принтер",
+      "печать lrdp",
+      "печать rdp",
+      "не печатает",
+      "проблема печати",
+      "настройка печати",
+      "печать из 1с"
+    ],
+    "заявка": [
+      "обращение",
+      "тикет",
+      "задача",
+      "инцидент"
     ],
     "Отладка": [
       "отладка",
@@ -1089,13 +1033,69 @@
       "предметы отладки",
       "отладкы"
     ],
-    "Работы 2-й линии": [
-      "работы 2 линии",
-      "2 линия",
-      "2-я линия",
-      "платные работы",
-      "привлечение программистов",
-      "локальная 1с"
+    "1с": [
+      "1с предприятие",
+      "1с бухгалтерия",
+      "1с платформа",
+      "1с конфигурация"
+    ],
+    "логирование": [
+      "лог",
+      "логи",
+      "логирование http",
+      "логирование https",
+      "http лог",
+      "логирование запросов"
+    ],
+    "techsupport": [
+      "техсапорт",
+      "служебный пользователь",
+      "служебный акк",
+      "tech",
+      "support"
+    ],
+    "телефония": [
+      "Дом.ру",
+      "мегафон",
+      "atc",
+      "телефония",
+      "телефони",
+      "телефониа",
+      "телефониы"
+    ],
+    "График": [
+      "Отпуск",
+      "каникулы",
+      "график",
+      "отпуска",
+      "отпуски",
+      "смен",
+      "смены",
+      "графика",
+      "графикы"
+    ],
+    "эцп": [
+      "электронная подпись",
+      "цифровая подпись",
+      "электронно цифровая подпись"
+    ],
+    "Регламентные задания": [
+      "рег задания",
+      "рег.задания",
+      "фоновые задания",
+      "регламентные",
+      "включение регламентных"
+    ],
+    "подпись": [
+      "эцп",
+      "электронная подпись"
+    ],
+    "ошибка": [
+      "проблема",
+      "сбой",
+      "неисправность",
+      "баг",
+      "глюк"
     ]
   }
 }
